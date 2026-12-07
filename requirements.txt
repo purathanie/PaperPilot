@@ -1,0 +1,11 @@
+
+streamlit
+pymupdf
+pandas
+scikit-learn
+google-genai
+python-dotenv
+matplotlib
+plotly
+reportlab
+pytest
